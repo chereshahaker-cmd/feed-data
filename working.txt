@@ -1,3 +1,5 @@
 hysteria2://31676725-b0fd-fed2-c857-2da8ce5a6e4f@c58136f7-tmm5c0-trnd2c-jjv2.nw4.hyhuawei.com:443?sni=c58136f7-tmm5c0-trnd2c-jjv2.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
+vless://632a4f96-e02f-4f9f-a995-8a5f1ffffd04@18.193.69.87:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=B2ZQo5nrMuDMDePWEcLkJB41hYRMkguc6FzbMm4cYyI&security=reality&sni=www.amazon.com&type=tcp#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AC%F0%9F%87%A7%20%7C%20%5BBL%5D
+hysteria2://nDEKfD96Ue@144.34.238.191:43812?sni=us.777678.xyz#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vmess://eyJ2IjoiMiIsInBzIjoiSVIg8J+HrvCfh7cgfCBAUmF5ZGlrYWx4IHwgRkM5MzMzIiwiYWRkIjoiMTA5Ljk0LjE2NC43NCIsInBvcnQiOiIyMDgwIiwiaWQiOiJiN2UzZThhZi1kMWNhLTQ1ZGEtYTk1Zi04YjlhZDc3Mzk4YjEiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiIifQ==
 hysteria2://5ec96249-b753-317a-b065-b67ad66b8185@14.137.237.98:60001?sni=hk01.kfc-520.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
