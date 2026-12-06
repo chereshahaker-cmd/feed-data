@@ -1,1 +1,2 @@
-hysteria2://e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9@6162db56-tpneo0-tqdv24-19xg1.hk3.hyhuawei.com:443?insecure=1&sni=6162db56-tpneo0-tqdv24-19xg1.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Kwu%20Tung%20%7C%20%5BBL%5D
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?sni=pl.alderfield.apruxdomain.xyz#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
+vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&allowInsecure=1&sni=www.microsoft.com&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore
