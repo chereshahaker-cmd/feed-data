@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T17:00:19+00:00",
+  "generated_at_utc": "2026-12-08T08:30:08+00:00",
   "source": "central_state.sqlite3 / observations",
   "mode": "STRICT_CENTRAL_AGGREGATED",
   "criteria": {
@@ -14,21 +14,22 @@
     "profile_limit": 200
   },
   "central": {
-    "nodes": 38592,
-    "observations_total": 17556,
-    "fresh_latest_non_engine_rows": 635,
-    "fresh_endpoint_scopes": 635,
-    "fresh_endpoints_seen": 635,
+    "nodes": 39656,
+    "observations_total": 17966,
+    "fresh_latest_non_engine_rows": 351,
+    "fresh_endpoint_scopes": 351,
+    "fresh_endpoints_seen": 351,
     "network_scopes_seen": 1,
     "latest_classifications": {
-      "DEAD": 525,
-      "DEGRADED": 5,
-      "GOOD": 8,
-      "NONWORKING": 97
+      "DEAD": 266,
+      "DEGRADED": 12,
+      "GOOD": 7,
+      "NONWORKING": 62,
+      "TUNNEL_OK_SITE_FAIL": 4
     }
   },
   "counts": {
-    "working": 10,
+    "working": 11,
     "fast": 7,
     "fast_low_latency": 2
   }
